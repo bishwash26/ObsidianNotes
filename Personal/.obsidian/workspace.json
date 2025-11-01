@@ -1,0 +1,354 @@
+{
+  "main": {
+    "id": "da543fecd3993742",
+    "type": "split",
+    "children": [
+      {
+        "id": "cf5279d633a2a2ef",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3c53f0cd76bd1356",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Design Patterns.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Design Patterns"
+            }
+          },
+          {
+            "id": "7a22a5c27b76dd51",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Introduction to game dev.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Introduction to game dev"
+            }
+          },
+          {
+            "id": "6e4f43794e9d352f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Design Patterns.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Design Patterns"
+            }
+          },
+          {
+            "id": "6e533fd51593188b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Singleton in Java.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Singleton in Java"
+            }
+          },
+          {
+            "id": "de8c739595ad7501",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "Untitled 1.base",
+                "viewName": "Table"
+              },
+              "icon": "lucide-table",
+              "title": "Untitled 1"
+            }
+          },
+          {
+            "id": "9c16f5ab1abd18ef",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Singleton in Java.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Singleton in Java"
+            }
+          },
+          {
+            "id": "681200447eae6946",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Singleton in Java.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Singleton in Java"
+            }
+          },
+          {
+            "id": "7ce29927a7529c92",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Streams API.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Streams API"
+            }
+          },
+          {
+            "id": "64f35d06c48d547e",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.9.14"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.9.14"
+            }
+          },
+          {
+            "id": "33097af27318d878",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Bike I want to try.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Bike I want to try"
+            }
+          },
+          {
+            "id": "79ea513604d2365c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "LLD.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "LLD"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0d5bd96591a8c48d",
+    "type": "split",
+    "children": [
+      {
+        "id": "f2fae5edd58755e0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9a5d9aa6445a1b95",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "489e8b41a02f4e3c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "9e7ed830542c52d8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "7add972170939077",
+    "type": "split",
+    "children": [
+      {
+        "id": "1652bf2dcce13189",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7222de6b80c41049",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Rabbit MQ.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Rabbit MQ"
+            }
+          },
+          {
+            "id": "0a1ad5b978b9b735",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Test From Bishwash.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Test From Bishwash"
+            }
+          },
+          {
+            "id": "05061a649cb372b1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "dcc2a85297e618a1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Test From Bishwash.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Test From Bishwash"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "6e533fd51593188b",
+  "lastOpenFiles": [
+    "Mortgage Mate/Draft.md",
+    "Untitled 1.base",
+    "Untitled.canvas",
+    "2025-11-01.md",
+    "Singleton in Java.md",
+    "Test 123.md",
+    "Test.md",
+    "Untitled 2.md",
+    "Untitled 1.md",
+    "Untitled.md",
+    "Threads.md",
+    "Untitled.base",
+    "When Tuning For Low Latency.md",
+    "Memory Optimization Technique.md",
+    "LLD.md",
+    "Introduction to game dev.md",
+    "Design Patterns.md",
+    "Credit Requirement.md",
+    "Mortgage Mate",
+    "Java Study/Fail-Fast vs Fail Safe Iterators.md",
+    "Synchronization.md",
+    "RAGs.md",
+    "Pasted image 20251027195047.png",
+    "Pasted image 20251027195002.png",
+    "Pasted image 20251027194836.png",
+    "Pasted image 20251027194757.png",
+    "Pasted image 20251027194703.png",
+    "Pasted image 20251027194520.png",
+    "Pasted image 20251027194508.png",
+    "Pasted image 20251027194459.png",
+    "Pasted image 20251027194256.png",
+    "Pasted image 20251027194202.png",
+    "MicroServices Pattern.md",
+    "Bike I want to try.md",
+    "LLD",
+    "OS Refresher.md",
+    "Java Study/Vector Vs ArrayList.md",
+    "Rabbit MQ.md",
+    "Streams API.md",
+    "Ashish Notes.md",
+    "Java Study"
+  ]
+}
